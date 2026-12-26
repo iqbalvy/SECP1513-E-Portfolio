@@ -83,7 +83,7 @@ This portfolio serves as a record of my learning progress and practical experien
 
 ## 📂 Assignments and Activities
 
-### 1. Industry Talk / Webinar
+### 2. Industry Talk / Webinar
 
 #### A. Industry Talk 1 — *From Developer to CEO* (Assignment 2)
 **Speaker:** Assoc. Prof. Dr. Hj. Mohamad Hafis Izran bin Ishak (CEO, AR Mechatronic PLT & CEO, myReds)  
@@ -100,8 +100,6 @@ An industry sharing session on bridging technical engineering skills with busine
 **Evidence & Reflection:**  
 - [View Poster, Webinar Material & Reflection (GitHub Repo)](https://github.com/iqbalvy/SECP1513-Industry-Talk-1)
 
----
-
 #### B. Industrial Talk 4.0 — *Future Career for CS/IT Graduates* (Assignment 4)
 **Speaker:** Ts. Nor Faiz Bin Muhammad Noor (Bintara Solutions Sdn Bhd)  
 **Date:** 9 December 2026 (2:30 PM – 4:30 PM) | **Platform:** Online Webex  
@@ -115,25 +113,7 @@ A TIS webinar focusing on how AI and shifting industry demands are reshaping CS/
 - AI tools like ChatGPT and Claude improve productivity, but developers are still needed to understand code, debug, test, and verify that systems meet user requirements.
 
 **Evidence & Reflection:**  
-- [View Assignment 4 PDF, Summary & Reflection (GitHub Repo)](https://github.com/iqbalvy/SEC
-- [Read Industrial Talk 4.0 Reflection](./reflections/industry-talk-4.md)
-
-### 2. PC Assemble Lab
-
-**Overview**
-
-This practical activity involved learning about computer hardware components and the process of assembling a personal computer.
-
-**What I Learned**
-
-- Identifying the main components of a computer.
-- Understanding the functions of different hardware components.
-- Learning the basic process of PC assembly.
-- Appreciating the relationship between hardware components.
-
-**Evidence:** [Add PC assembly photos and lab documentation]
-
-[View PC Assembly Assignment](./assignments/pc-assembly/README.md)
+- [View Assignment 4 PDF, Summary & Reflection (GitHub Repo)](https://github.com/iqbalvy/SECP1513-Assignment-4-Industrial-Talk-4)
 
 ---
 
