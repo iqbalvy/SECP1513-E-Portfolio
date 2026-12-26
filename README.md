@@ -163,7 +163,8 @@ Reflection is an important part of my learning process. It allows me to evaluate
 
 Individual reflections will be documented for each assignment and project.
 
-- [Industry Talk Reflection](./reflections/industry-talk.md)
+- [Industry Talk 1 Reflection](https://github.com/iqbalvy/SECP1513-Industry-Talk-1)
+- [Industrial Talk 4.0 Reflection](./reflections/industry-talk-4.md)
 - [PC Assembly Reflection](./reflections/pc-assembly.md)
 - [Design Thinking Reflection](./reflections/design-thinking.md)
 
