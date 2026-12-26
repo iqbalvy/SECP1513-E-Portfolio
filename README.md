@@ -85,21 +85,38 @@ This portfolio serves as a record of my learning progress and practical experien
 
 ### 1. Industry Talk / Webinar
 
-**Overview**
+#### A. Industry Talk 1 — *From Developer to CEO* (Assignment 2)
+**Speaker:** Assoc. Prof. Dr. Hj. Mohamad Hafis Izran bin Ishak (CEO, AR Mechatronic PLT & CEO, myReds)  
+**Date:** 26 October 2026 (2:00 PM – 4:00 PM) | **Organiser:** Faculty of Computing, UTM  
 
-This section documents my participation in industry talks and webinars related to technology and information systems.
+**Overview**  
+An industry sharing session on bridging technical engineering skills with business thinking—covering the Developer Paradox, *User vs. Buyer*, data privacy, and real-world system building (using the `myReds` platform as a case study).
 
 **What I Learned**
+- ICT is not just about writing code; it is about solving real-world problems while balancing cost, maintenance, risk, and user needs.
+- Responsibility continues after launching an app, especially regarding data privacy and system reliability.
+- Even when using AI to speed up development, human accountability and trust remain essential.
 
-- Understanding current developments in the technology industry.
-- Gaining insights into professional careers in information technology.
-- Learning about the importance of continuous learning in the technology field.
-
-**Evidence:** [Add event photos, screenshots and materials]
-
-[View Industry Talk Assignment](./assignments/industry-talk/README.md)
+**Evidence & Reflection:**  
+- [View Poster, Webinar Material & Reflection (GitHub Repo)](https://github.com/iqbalvy/SECP1513-Industry-Talk-1)
 
 ---
+
+#### B. Industrial Talk 4.0 — *Future Career for CS/IT Graduates* (Assignment 4)
+**Speaker:** Ts. Nor Faiz Bin Muhammad Noor (Bintara Solutions Sdn Bhd)  
+**Date:** 9 December 2026 (2:30 PM – 4:30 PM) | **Platform:** Online Webex  
+
+**Overview**  
+A TIS webinar focusing on how AI and shifting industry demands are reshaping CS/IT careers, Malaysia's digital economy targets, and how students can stand out before graduation.
+
+**What I Learned**
+- Beyond GPA, employers prioritize fast learning, problem-solving, communication, and initiative—and recruiters check GitHub and LinkedIn profiles before interviews.
+- By 2030, an estimated 170 million new jobs will emerge while 92 million will be displaced, and around 39% of current skills may become outdated.
+- AI tools like ChatGPT and Claude improve productivity, but developers are still needed to understand code, debug, test, and verify that systems meet user requirements.
+
+**Evidence & Reflection:**  
+- [View Assignment 4 PDF (Group 4 Milo Gang)](./assignments/industry-talk/Assignment%204%20(Group%204%20Milo%20Gang).pdf)
+- [Read Industrial Talk 4.0 Reflection](./reflections/industry-talk-4.md)
 
 ### 2. PC Assemble Lab
 
