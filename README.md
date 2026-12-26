@@ -115,7 +115,7 @@ A TIS webinar focusing on how AI and shifting industry demands are reshaping CS/
 - AI tools like ChatGPT and Claude improve productivity, but developers are still needed to understand code, debug, test, and verify that systems meet user requirements.
 
 **Evidence & Reflection:**  
-- [View Assignment 4 PDF (Group 4 Milo Gang)](./assignments/industry-talk/Assignment%204%20(Group%204%20Milo%20Gang).pdf)
+- [View Assignment 4 PDF, Summary & Reflection (GitHub Repo)](https://github.com/iqbalvy/SEC
 - [Read Industrial Talk 4.0 Reflection](./reflections/industry-talk-4.md)
 
 ### 2. PC Assemble Lab
